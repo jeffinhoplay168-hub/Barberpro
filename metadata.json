@@ -1,0 +1,8 @@
+{
+  "name": "Copy of BarberPro System",
+  "description": "Sistema de gestão completo para barbearias com painéis exclusivos para barbeiros e clientes, incluindo consultoria de estilo com IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
